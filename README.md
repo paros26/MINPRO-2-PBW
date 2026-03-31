@@ -1,227 +1,136 @@
-# minpro_1_PBW
+# MINI PROJECT 2 PBW
 
-# MUHAMMAD FARROS ANAND | 2409116085
+##  Muhammad Farros Anand  
+**NIM:** 2409116085  
 
-#📌 Deskripsi Project
+---
 
-Website ini merupakan portfolio pribadi berbasis HTML dan CSS yang menampilkan informasi tentang diri saya, kemampuan (skills), pengalaman, serta project yang pernah dibuat.
+##  Deskripsi Project
 
-Website ini menggunakan Bootstrap 5 untuk membantu tampilan agar lebih rapi, modern, dan responsif.
+Website ini merupakan **portfolio pribadi berbasis PHP & MySQL (dinamis)** yang menampilkan informasi tentang diri saya, kemampuan (skills), serta project yang pernah dibuat.
 
-🧭 1. Navbar
+Berbeda dengan versi sebelumnya (statis HTML & CSS), pada versi ini seluruh data diambil langsung dari **database**, sehingga lebih fleksibel dan mudah untuk dikembangkan.
+
+Website ini juga menggunakan **Bootstrap 5** untuk tampilan yang modern, responsif, dan user-friendly.
+
+---
+
+
+
+##  1. Navbar
+
+<img width="1909" height="66" alt="image" src="https://github.com/user-attachments/assets/ec8bcc03-2099-49c9-a38f-1ceb8df9ef39" />
+
 
 Menampilkan menu navigasi:
+- Home
+- About
+- Projects
+- Contact
 
-Home
+**Fitur:**
+- Fixed di atas (fixed-top)
+- Glass effect (blur + transparan)
+- Responsive (Bootstrap)
 
-About
+---
 
-Projects
+##  2. Home 
 
-Contact
-
-<img width="1919" height="110" alt="image" src="https://github.com/user-attachments/assets/84eacbb5-a058-40c3-9073-4e0d38db4fc6" />
-
-
-Navbar berada di bagian atas (fixed)
-
-Background transparan + blur (glass effect)
-
-🏠 2. Home (Hero Section)
-
-Menampilkan:
-
-Foto profil
-
-Nama
-
-
-
-Tombol menuju section lain
-
-<img width="1919" height="913" alt="image" src="https://github.com/user-attachments/assets/2c95c488-1cee-4cda-8994-bf1743e77b0b" />
-
-
-Background gradient (biru ke ungu)
-
-Teks berada di tengah
-
-Terdapat animasi masuk (fade up)
-
-Efek typing pada teks
-
-👤 3. About Me
-
-Menampilkan:
-
-Deskripsi diri
-
-Pengalaman
-
-Skill dalam bentuk progress bar
-
-<img width="1919" height="699" alt="image" src="https://github.com/user-attachments/assets/ebd01baf-0ed7-40cd-b9de-e13c5438bcec" />
-
-
-
-Layout 2 kolom
-
-Progress bar berwarna gradient
-
-Tampilan rapi dan informatif
-
-💼 4. Projects
-
-Menampilkan:
-
-Daftar project dalam bentuk card
-
-<img width="1919" height="616" alt="image" src="https://github.com/user-attachments/assets/36145d8e-f6ad-41a1-a7b2-957b97af6f6e" />
-
-
-
-Grid 3 kolom
-
-Card memiliki efek hover (naik dan zoom)
-
-Gambar + judul + deskripsi
-
-📞 5. Contact
-
-<img width="1913" height="289" alt="image" src="https://github.com/user-attachments/assets/3056fb99-cd1f-4aed-94d1-6183cda0fe85" />
+<img width="1919" height="908" alt="image" src="https://github.com/user-attachments/assets/d7a73e3a-52a9-4068-8534-a2ce4909f729" />
 
 
 Menampilkan:
+- Foto profil (dari database)
+- Nama
+- Role
+- Deskripsi
 
-Email
+**Fitur:**
+- Background gradient (biru)
+- Animasi fade up
+- Efek typing text
+- Tombol ke section project
 
-Tombol WhatsApp
+---
 
-Tampilan:
+##  3. About Me
 
-Posisi di tengah
+<img width="1919" height="833" alt="image" src="https://github.com/user-attachments/assets/fcfc3e1b-ad6f-4468-801b-207664cd717f" />
 
-Tombol interaktif
 
-# PENJELASAN KODE
+Menampilkan:
+- Deskripsi diri
+- Pengalaman
+- Skills (progress bar)
 
-💻 Penjelasan Code Setiap Section / Fitur
-🧭 Navbar
-<nav class="navbar navbar-expand-lg fixed-top navbar-dark">
+**Fitur:**
+- Layout 2 kolom
+- Card design modern
+- Progress bar dengan gradient
 
-Penjelasan:
+---
 
-navbar → komponen navigasi dari Bootstrap
+##  4. Projects
 
-fixed-top → navbar tetap di atas saat scroll
+<img width="1919" height="750" alt="image" src="https://github.com/user-attachments/assets/1225cc34-99dc-4f29-9510-8e31d3e3331f" />
 
-navbar-dark → warna teks terang
+Menampilkan daftar project dari database.
 
-🏠 Hero Section
-<section class="hero d-flex align-items-center text-center">
+**Fitur:**
+- Grid 3 kolom
+- Card modern dengan hover effect
+- Gambar + judul + deskripsi
+- Ukuran card konsisten (rapi)
+- Tanpa tombol detail (clean UI)
 
-Penjelasan:
+---
 
-d-flex → menggunakan flexbox
+##  5. Contact
 
-align-items-center → posisi vertikal tengah
+<img width="1919" height="297" alt="image" src="https://github.com/user-attachments/assets/ee812970-ca17-4cd3-8104-ab42c70aef33" />
 
-text-center → teks rata tengah
 
-👤 About Me
-<div class="row">
-    <div class="col-md-6">
+Menampilkan:
+- Email (dari database)
+- Tombol WhatsApp
 
-Penjelasan:
+**Fitur:**
+- Background sama seperti hero (gradient)
+- Tombol interaktif
+- Posisi center
 
-row → membuat baris layout
+---
 
-col-md-6 → membagi menjadi 2 kolom
+##  Struktur Database
 
-Progress bar:
+<img width="269" height="155" alt="image" src="https://github.com/user-attachments/assets/31ecfeb4-b0a8-4cad-866c-96f5e9391f4b" />
 
-<div class="progress">
-  <div class="progress-bar" style="width:90%"></div>
-</div>
-💼 Projects
-<div class="card modern-card">
 
-Penjelasan:
+### 1. Tabel `users`
 
-card → komponen Bootstrap
+<img width="1234" height="138" alt="image" src="https://github.com/user-attachments/assets/f8902b4a-b3f9-4aee-9c89-0f3ca2092aa4" />
 
-modern-card → custom CSS (shadow & hover effect)
+Menyimpan data profil:
+- nama
+- role
+- deskripsi
+- email
+- wa
+- foto
 
-📞 Contact
-<a href="https://wa.me/..." class="btn btn-success">
+### 2. Tabel `skills`
 
-Penjelasan:
+<img width="856" height="256" alt="image" src="https://github.com/user-attachments/assets/76038c0e-73b8-4659-bda0-818dfd209e98" />
 
-btn → tombol Bootstrap
+Menyimpan data skill (opsional pengembangan)
 
-btn-success → warna hijau
+### 3. Tabel `projects`
 
-🎨 Penjelasan CSS (style.css)
-1. Global
-body {
-    font-family: 'Segoe UI', sans-serif;
-}
+<img width="1007" height="180" alt="image" src="https://github.com/user-attachments/assets/556fc856-cf69-45fc-970b-9831b7b2b297" />
 
-Mengatur font dan tampilan dasar.
 
-2. Hero
-.hero {
-    background: linear-gradient(135deg, #0d6efd, #6610f2);
-}
-
-Memberikan background gradient.
-
-3. Card
-.modern-card:hover {
-    transform: translateY(-10px);
-}
-
-Efek hover agar card terlihat interaktif.
-
-4. Animasi
-@keyframes fadeUp { ... }
-
-Digunakan untuk animasi muncul pada Hero.
-
-5. Dark Mode
-#dark-toggle:checked ~ * {
-    background: #121212;
-}
-
-Mengaktifkan mode gelap tanpa JavaScript.
-
-6. Gradient Text
-.gradient-text {
-    -webkit-text-fill-color: transparent;
-}
-
-Memberikan efek warna gradient pada teks.
-
-# 🛠️ Teknologi yang Digunakan
-
-HTML
-
-Struktur dasar website
-
-CSS
-
-Styling (warna, layout, animasi)
-
-Bootstrap 5
-
-Navbar
-
-Grid system
-
-Card
-
-Button
-
-Progress bar
-
-Responsive design
+Menyimpan data project:
+- judul
+- deskripsi
+- gambar
